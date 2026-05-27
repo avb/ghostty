@@ -294,6 +294,8 @@ jobs:
 
       - name: Install zig
         uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2.2.1
+        with:
+          version: 0.15.2
 
       - name: Build Example
         shell: pwsh
@@ -710,6 +712,8 @@ jobs:
 
       - name: Setup Zig
         uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2.2.1
+        with:
+          version: 0.15.2
 
       - name: Test libghostty-vt
         run: zig build test-lib-vt
@@ -727,6 +731,8 @@ jobs:
 
       - name: Setup Zig
         uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2.2.1
+        with:
+          version: 0.15.2
 
       - name: Build libghostty (GNU ABI)
         run: zig build -Dtarget=native-native-gnu -Dapp-runtime=none
@@ -1400,6 +1406,8 @@ jobs:
 
       - name: Setup Zig
         uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2.2.1
+        with:
+          version: 0.15.2
 
       - name: Test
         run: zig build -Dapp-runtime=none test
